@@ -1,0 +1,202 @@
+[
+    {
+        "formacao": "4-3-3",
+        "data": "26/11/2026 16:23",
+        "jogadores": [
+            {
+                "posicao": "Goleiro",
+                "jogador": "Dida"
+            },
+            {
+                "posicao": "Lateral Direito",
+                "jogador": "Cafu"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Franco Baresi"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Alessandro Nesta"
+            },
+            {
+                "posicao": "Lateral Esquerdo",
+                "jogador": "Paolo Maldini"
+            },
+            {
+                "posicao": "Volante",
+                "jogador": "Frank Rijkaard"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Andrea Pirlo"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Clarence Seedorf"
+            },
+            {
+                "posicao": "Ponta Direita",
+                "jogador": "Alexandre Pato"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Ronaldo Nazario"
+            },
+            {
+                "posicao": "Ponta Esquerda",
+                "jogador": "Ronaldinho Gaucho"
+            }
+        ]
+    },
+    {
+        "formacao": "3-4-1-2",
+        "data": "26/11/2026 16:26",
+        "jogadores": [
+            {
+                "posicao": "Goleiro",
+                "jogador": "Lorenzo Buffon"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Franco Baresi"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Paolo Maldini"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Alessandro Nesta"
+            },
+            {
+                "posicao": "Lateral Direito",
+                "jogador": "Cafu"
+            },
+            {
+                "posicao": "Lateral Esquerdo",
+                "jogador": "Serginho"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Andrea Pirlo"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Clarence Seedorf"
+            },
+            {
+                "posicao": "Meia Atacante",
+                "jogador": "Kaka"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Marco van Basten"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Alexandre Pato"
+            }
+        ]
+    },
+    {
+        "formacao": "4-4-2",
+        "data": "26/11/2026 16:28",
+        "jogadores": [
+            {
+                "posicao": "Goleiro",
+                "jogador": "Christian Abbiati"
+            },
+            {
+                "posicao": "Lateral Direito",
+                "jogador": "Massimo Oddo"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Paolo Maldini"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Franco Baresi"
+            },
+            {
+                "posicao": "Lateral Esquerdo",
+                "jogador": "Theo Hernandez"
+            },
+            {
+                "posicao": "Meia Direita",
+                "jogador": "David Beckham"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Andrea Pirlo"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Gianni Rivera"
+            },
+            {
+                "posicao": "Meia Esquerda",
+                "jogador": "Serginho"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Ronaldo Nazario"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Alexandre Pato"
+            }
+        ]
+    },
+    {
+        "formacao": "4-4-2",
+        "data": "27/11/2026 21:13",
+        "jogadores": [
+            {
+                "posicao": "Goleiro",
+                "jogador": "Dida"
+            },
+            {
+                "posicao": "Lateral Direito",
+                "jogador": "Cafu"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Paolo Maldini"
+            },
+            {
+                "posicao": "Zagueiro",
+                "jogador": "Roque Júnior"
+            },
+            {
+                "posicao": "Lateral Esquerdo",
+                "jogador": "Serginho"
+            },
+            {
+                "posicao": "Meia Direita",
+                "jogador": "David Beckham"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Andrea Pirlo"
+            },
+            {
+                "posicao": "Meio-campo",
+                "jogador": "Clarence Seedorf"
+            },
+            {
+                "posicao": "Meia Esquerda",
+                "jogador": "Ronaldinho Gaucho"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Ronaldo Nazario"
+            },
+            {
+                "posicao": "Centroavante",
+                "jogador": "Marco van Basten"
+            }
+        ]
+    }
+]
